@@ -1,27 +1,28 @@
-# Semaphore Link
+# Unofficial Telegram Copier App for MT5
 
-**Free Windows companion app for the MetaTrader 5 utility "Signal Copier Semaphore – Telegram to MT5".**
+**Free Windows companion app for the MetaTrader 5 utility "Telegram MT5 Copier".**
 
-Semaphore Link reads the Telegram channels you choose with **your own Telegram account**, recognises trading signals and follow-up messages, and hands them to the Semaphore EA in MetaTrader 5 through files in the MT5 *Common* folder. The EA sizes and executes the trades with your risk settings.
+Unofficial Telegram Copier App for MT5 reads the Telegram channels you choose with **your own Telegram account**, recognises trading signals and follow-up messages, and hands them to the Telegram MT5 Copier EA in MetaTrader 5 through files in the MT5 *Common* folder. The EA sizes and executes the trades with your risk settings.
 
-Semaphore Link is an **unofficial Telegram client** and is not affiliated with Telegram. It only reads; it never sends a message.
+Unofficial Telegram Copier App for MT5 is an **unofficial Telegram client** and is not affiliated with Telegram. It only reads; it never sends a message.
 
 ## Download
 
 Get the latest version from **[Releases](../../releases/latest)**:
 
-- `SemaphoreLink-<version>-win-x64.exe` – the app (single file, no installer)
-- `SHA256SUMS.txt` – checksum to verify the download
+- `TelegramMT5CopierApp-<version>-win-x64.exe` – the app (single file, no installer)
+- `Telegram_MT5_Copier_ExportM1.ex5` – free MT5 script that exports the M1 candles the channel backtest needs
+- `SHA256SUMS.txt` – checksums to verify the downloads
 
 ### Verify the download (recommended)
 
 In PowerShell, in your Downloads folder:
 
 ```powershell
-Get-FileHash .\SemaphoreLink-1.0.0-win-x64.exe -Algorithm SHA256
+Get-FileHash .\TelegramMT5CopierApp-1.1.0-win-x64.exe -Algorithm SHA256
 ```
 
-The hash must match the line in `SHA256SUMS.txt` (and the value in the Semaphore blog post on MQL5).
+The hash must match the line in `SHA256SUMS.txt` (and the value in the Telegram MT5 Copier blog post on MQL5).
 
 ### "Windows protected your PC"
 
@@ -30,38 +31,40 @@ The app is not code-signed yet, so Windows SmartScreen may warn on the first sta
 ## Requirements
 
 - Windows 10/11 or Windows Server 2016+ (64-bit), PC or VPS
-- MetaTrader 5 with the Semaphore EA, on the **same** computer and Windows user
-- A Telegram account and your own API key (api_id / api_hash) from [my.telegram.org](https://my.telegram.org) → *API development tools*
+- MetaTrader 5 with the Telegram MT5 Copier EA, on the **same** computer and Windows user
+- A Telegram account (no API key needed; the login is a QR code you scan with Telegram on your phone)
 - Edge, Chrome or Firefox (Internet Explorer is not supported)
 
-The MQL5 VPS rented inside the terminal is **not** enough – Semaphore Link has to run next to the terminal on a full Windows machine or Windows VPS.
+The MQL5 VPS rented inside the terminal is **not** enough – Unofficial Telegram Copier App for MT5 has to run next to the terminal on a full Windows machine or Windows VPS.
 
 ## First start
 
-1. Start `SemaphoreLink-1.0.0-win-x64.exe`. Your browser opens the Link page on `127.0.0.1` (only reachable from this computer).
-2. Enter api_id and api_hash, then your phone number, and click **Send login code**. Type the code from your Telegram app (and your two-step password if you use one).
+1. Start `TelegramMT5CopierApp-1.1.0-win-x64.exe`. Your browser opens the app page on `127.0.0.1` (only reachable from this computer).
+2. On the card **Connect your Telegram account** choose **QR code**, press **Show QR code** and scan it in Telegram on your phone: *Settings → Devices → Link Desktop Device* (and enter your two-step password if you use one). Logging in with phone number and code is still possible.
 3. Tick the channels to follow – leave **Dry run** on for every new channel.
-4. In MT5, attach the Semaphore EA to one chart per account. Its panel shows **LISTENING**.
+4. In MT5, attach the Telegram MT5 Copier EA to one chart per account. Its panel shows **LISTENING**.
+5. If nothing is copied, open **Diagnosis**: it checks the whole chain and names what is missing.
 
-Full setup guide: see the Semaphore blog post on the author's MQL5 profile and the user manual.
+Full setup guide: see the Telegram MT5 Copier blog post on the author's MQL5 profile and the user manual.
 
 ### Run at log-on (VPS)
 
-Task Scheduler → *Create Task* → trigger **At log on** → action: start `SemaphoreLink-1.0.0-win-x64.exe`. Enable automatic Windows log-on so the app and MT5 start again after a restart. Close Remote Desktop sessions instead of logging off.
+Task Scheduler → *Create Task* → trigger **At log on** → action: start `TelegramMT5CopierApp-1.1.0-win-x64.exe`. Enable automatic Windows log-on so the app and MT5 start again after a restart. Close Remote Desktop sessions instead of logging off.
 
 ## Privacy
 
-- Your Telegram session and API key are stored **encrypted for your Windows user** (DPAPI) in `%LOCALAPPDATA%\Semaphore`.
-- No server in between, no telemetry, no licence check. Nothing leaves your computer except the normal connection to Telegram.
-- The app acts only on the chats you tick.
+- Your Telegram session (and, if you enter them, an AI key or a Discord bot token) is stored **encrypted for your Windows user** (DPAPI) in `%LOCALAPPDATA%\TelegramMT5Copier`.
+- No server of the author in between, no telemetry, no licence check.
+- The app connects to Telegram and checks GitHub once a day for a new version. Only if you switch them on: the AI provider you chose receives the text (or picture) of a message the built-in rules could not read; Discord is read through your own bot; TradingView alerts arrive through your own tunnel.
+- The app reads only the chats you tick and never sends a message.
 
 ## Uninstall
 
-Delete the EXE and the folder `%LOCALAPPDATA%\Semaphore`. End the session in Telegram → *Settings → Devices* ("Semaphore Link"). Signal files in `%APPDATA%\MetaQuotes\Terminal\Common\Files\Semaphore` can be deleted as well.
+Delete the EXE and the folder `%LOCALAPPDATA%\TelegramMT5Copier`. End the session in Telegram → *Settings → Devices* ("Unofficial Telegram Copier App for MT5"). Signal files in `%APPDATA%\MetaQuotes\Terminal\Common\Files\TelegramMT5Copier` can be deleted as well.
 
 ## Support
 
-Questions and bug reports: via the Semaphore product page / comments on MQL5.
+Questions and bug reports: via the Telegram MT5 Copier product page / comments on MQL5.
 
 ## Disclaimer
 
