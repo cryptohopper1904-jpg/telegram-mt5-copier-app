@@ -8,6 +8,8 @@ Unofficial Telegram Copier App for MT5 is an **unofficial Telegram client** and 
 
 ## Download
 
+> **Version 1.1 is not released yet.** The release page still holds the older 1.0.0 build under its former name. This page describes 1.1; the download will appear here when it is published.
+
 Get the latest version from **[Releases](../../releases/latest)**:
 
 - `TelegramMT5CopierApp-<version>-win-x64.exe` – the app (single file, no installer)
