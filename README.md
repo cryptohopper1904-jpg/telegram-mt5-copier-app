@@ -1,14 +1,12 @@
-# Unofficial Telegram Copier App for MT5
+# Telegram MT5 Copier App
 
 **Free Windows companion app for the MetaTrader 5 utility "Telegram MT5 Copier".**
 
-Unofficial Telegram Copier App for MT5 reads the Telegram channels you choose with **your own Telegram account**, recognises trading signals and follow-up messages, and hands them to the Telegram MT5 Copier EA in MetaTrader 5 through files in the MT5 *Common* folder. The EA sizes and executes the trades with your risk settings.
+Telegram MT5 Copier App reads the Telegram channels you choose with **your own Telegram account**, recognises trading signals and follow-up messages, and hands them to the Telegram MT5 Copier EA in MetaTrader 5 through files in the MT5 *Common* folder. The EA sizes and executes the trades with your risk settings.
 
-Unofficial Telegram Copier App for MT5 is an **unofficial Telegram client** and is not affiliated with Telegram. It only reads; it never sends a message.
+Telegram MT5 Copier App is an **unofficial Telegram client** and is not affiliated with Telegram. It only reads; it never sends a message.
 
 ## Download
-
-> **Version 1.1 is not released yet.** The release page still holds the older 1.0.0 build under its former name. This page describes 1.1; the download will appear here when it is published.
 
 Get the latest version from **[Releases](../../releases/latest)**:
 
@@ -21,7 +19,7 @@ Get the latest version from **[Releases](../../releases/latest)**:
 In PowerShell, in your Downloads folder:
 
 ```powershell
-Get-FileHash .\TelegramMT5CopierApp-1.1.0-win-x64.exe -Algorithm SHA256
+Get-FileHash .\TelegramMT5CopierApp-1.1.1-win-x64.exe -Algorithm SHA256
 ```
 
 The hash must match the line in `SHA256SUMS.txt` (and the value in the Telegram MT5 Copier blog post on MQL5).
@@ -37,11 +35,11 @@ The app is not code-signed yet, so Windows SmartScreen may warn on the first sta
 - A Telegram account (no API key needed; the login is a QR code you scan with Telegram on your phone)
 - Edge, Chrome or Firefox (Internet Explorer is not supported)
 
-The MQL5 VPS rented inside the terminal is **not** enough – Unofficial Telegram Copier App for MT5 has to run next to the terminal on a full Windows machine or Windows VPS.
+The MQL5 VPS rented inside the terminal is **not** enough – Telegram MT5 Copier App has to run next to the terminal on a full Windows machine or Windows VPS.
 
 ## First start
 
-1. Start `TelegramMT5CopierApp-1.1.0-win-x64.exe`. Your browser opens the app page on `127.0.0.1` (only reachable from this computer).
+1. Start `TelegramMT5CopierApp-1.1.1-win-x64.exe`. Your browser opens the app page on `127.0.0.1` (only reachable from this computer).
 2. On the card **Connect your Telegram account** choose **QR code**, press **Show QR code** and scan it in Telegram on your phone: *Settings → Devices → Link Desktop Device* (and enter your two-step password if you use one). Logging in with phone number and code is still possible.
 3. Tick the channels to follow – leave **Dry run** on for every new channel.
 4. In MT5, attach the Telegram MT5 Copier EA to one chart per account. Its panel shows **LISTENING**.
@@ -51,7 +49,7 @@ Full setup guide: see the Telegram MT5 Copier blog post on the author's MQL5 pro
 
 ### Run at log-on (VPS)
 
-Task Scheduler → *Create Task* → trigger **At log on** → action: start `TelegramMT5CopierApp-1.1.0-win-x64.exe`. Enable automatic Windows log-on so the app and MT5 start again after a restart. Close Remote Desktop sessions instead of logging off.
+Task Scheduler → *Create Task* → trigger **At log on** → action: start `TelegramMT5CopierApp-1.1.1-win-x64.exe`. Enable automatic Windows log-on so the app and MT5 start again after a restart. Close Remote Desktop sessions instead of logging off.
 
 ## Privacy
 
@@ -62,7 +60,7 @@ Task Scheduler → *Create Task* → trigger **At log on** → action: start `Te
 
 ## Uninstall
 
-Delete the EXE and the folder `%LOCALAPPDATA%\TelegramMT5Copier`. End the session in Telegram → *Settings → Devices* ("Unofficial Telegram Copier App for MT5"). Signal files in `%APPDATA%\MetaQuotes\Terminal\Common\Files\TelegramMT5Copier` can be deleted as well.
+Delete the EXE and the folder `%LOCALAPPDATA%\TelegramMT5Copier`. End the session in Telegram → *Settings → Devices* ("Telegram MT5 Copier App"). Signal files in `%APPDATA%\MetaQuotes\Terminal\Common\Files\TelegramMT5Copier` can be deleted as well.
 
 ## Support
 

@@ -1,24 +1,24 @@
-Unofficial Telegram Copier App for MT5 – Freeware Licence
+Telegram MT5 Copier App – Freeware Licence
 Copyright (c) 2026 Pitt Petruschke (PiP). All rights reserved.
 
-1. Permission. You may download, install and use Unofficial Telegram Copier App for MT5 free of charge, on any number of
+1. Permission. You may download, install and use Telegram MT5 Copier App free of charge, on any number of
    computers, for use with the Telegram MT5 Copier EA for MetaTrader 5.
 
-2. Restrictions. You may not sell, rent or sublicense Unofficial Telegram Copier App for MT5, distribute modified copies,
+2. Restrictions. You may not sell, rent or sublicense Telegram MT5 Copier App, distribute modified copies,
    or remove copyright or licence notices. You may share the unmodified download link.
 
-3. Your accounts. Unofficial Telegram Copier App for MT5 uses your own Telegram account.
+3. Your accounts. Telegram MT5 Copier App uses your own Telegram account.
    You are responsible for complying with Telegram's terms of service and with the rules of your
    broker or prop firm (many prop firms forbid copying third-party signals).
 
-4. No warranty. Unofficial Telegram Copier App for MT5 is provided "as is", without warranty of any kind, express or
+4. No warranty. Telegram MT5 Copier App is provided "as is", without warranty of any kind, express or
    implied, including fitness for a particular purpose. Trading carries a high risk of loss.
    Signals may be wrong, late, misread or missed.
 
 5. Limitation of liability. To the extent permitted by law, the author is not liable for any
    losses, including trading losses, lost profits or data loss, arising from the use of or the
-   inability to use Unofficial Telegram Copier App for MT5. Mandatory statutory liability (for intent, gross negligence
+   inability to use Telegram MT5 Copier App. Mandatory statutory liability (for intent, gross negligence
    or injury to life, body or health) remains unaffected.
 
-6. Telegram. Unofficial Telegram Copier App for MT5 is an unofficial Telegram client and is not affiliated with,
+6. Telegram. Telegram MT5 Copier App is an unofficial Telegram client and is not affiliated with,
    endorsed by or sponsored by Telegram.
